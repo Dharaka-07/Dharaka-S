@@ -15,13 +15,13 @@
 I'm a second-year B.E. CSE (Artificial Intelligence & Machine Learning) student at KGiSL, interested in building practical solutions with machine learning, AI, software development, and blockchain technology.
 
 I enjoy learning by building projects, experimenting with new tools, and turning ideas into working applications. My primary career goal is to grow into a Machine Learning Engineer and contribute to real-world AI products.
-- Pursuing B.E. CSE (AI & ML) at KGiSL
-- Focused on Machine Learning, AI, and Python development
-- Exploring blockchain, Ethereum, and smart contracts
+- Pursuing B.E. CSE (AI & ML) at KGiSL.
+- Focused on Machine Learning, AI, and Python development.
+- Exploring blockchain, Ethereum, and smart contracts.
 - Practising problem-solving and strengthening programming fundamentals
 - Interested in building useful, user-focused applications
-Skills & Technologies
-Programming Languages
+Skills & Technologies.
+Programming Languages:
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
